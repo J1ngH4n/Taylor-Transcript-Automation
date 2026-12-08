@@ -1,0 +1,32 @@
+# Private browser state and course material
+browser_profile/
+transcripts/
+recordings.json
+recordings.tmp
+module_info.json
+module_info.tmp
+extraction_report.json
+extraction_report.tmp
+All_Transcripts.txt
+/legacy_course_url.txt
+*.srt
+*.vtt
+*.har
+
+# Local credentials and tooling
+.env
+.env.*
+*.pem
+*.key
+.auth/
+storage_state*.json
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+playwright-report/
+test-results/
+*.log
