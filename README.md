@@ -2,9 +2,13 @@
 
 Download Panopto captions for a Taylor's myTIMeS module you can access. The tool saves lecture and tutorial transcripts in separate folders for each module. On subsequent runs, it skips recordings whose transcripts were already saved successfully.
 
-## Windows setup
+## Setup
 
-Install Python 3.10 or later, then open PowerShell in the project folder and run:
+Clone this repository or download and extract its ZIP, then open a terminal in the project folder.
+
+### Windows
+
+Install Python 3.10 or later and run these commands in PowerShell.
 
 ```powershell
 py -3 -m venv .venv
@@ -13,8 +17,23 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe extract.py
 ```
 
+### macOS
+
+Use macOS 14 Sonoma or later on an Apple silicon or Intel Mac. If you need Python, install [Python 3.13 for macOS](https://www.python.org/downloads/macos/). In Terminal, create a fresh environment on your Mac and install Playwright's Chromium.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m playwright install chromium
+.venv/bin/python extract.py
+```
+
+When moving from Windows, create a new `.venv` on the Mac and sign in again in Chromium on your first run.
+
+## Use the extractor
+
 1. Paste the myTIMeS course URL when prompted.
-2. Complete Taylor's sign-in in the Chromium window. Wait for the course and its Panopto sidebar to appear, then press Enter in PowerShell.
+2. Complete Taylor's sign-in in the Chromium window. Wait for the course and its Panopto sidebar to appear, then press Enter in the terminal.
 3. If the Panopto viewer asks you to sign in, complete that step too. Press Enter once the recording player is visible.
 4. Paste another course URL or type `exit` to close the program.
 
